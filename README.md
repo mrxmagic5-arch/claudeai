@@ -1,2 +1,0 @@
-# claudeai
-mf-site
